@@ -14,13 +14,6 @@ Vnets --> SubNets
 - 3. services
 - 4. elk
 
-| Vnet | Subnet | IP | IP range |
-|---------|---------|---------|---------|---------|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
-
-
 
 
 | Vnet | Subnet | IP  | IP start | IP end | 
